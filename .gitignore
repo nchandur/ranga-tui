@@ -34,3 +34,7 @@ go.work.sum
 # .vscode/
 data/
 bin/
+ranga-tui
+engines/
+clean: ; rm -rf rang
+.DS_Store
